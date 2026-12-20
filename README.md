@@ -1,29 +1,125 @@
-# Geoplot
+# 🌍 GeoPlot – Surveying Calculation & Visualization Workspace
 
-Build a professional, responsive web application called **GeoPlot**.
+**From Field Book to Drawing.**
 
-Do not create a generic dashboard or a static prototype. Build a genuinely functional surveying application with working data-entry tables, calculation engines, interactive coordinate visualization, validation, and export functionality.
+GeoPlot is a web-based surveying workspace designed to simplify surveying calculations, coordinate processing, data visualization, and drawing exports.
 
-Think like a developer creating a lightweight alternative to the repetitive Excel-based workflows used by civil engineering students and field surveyors.
+It brings essential surveying workflows into one place, allowing users to enter field observations, perform calculations, inspect results, visualize survey data, and export drawings.
 
-Prioritize calculation accuracy, usability, transparency, and a clean professional interface.
+🌐 **Live Application:** https://survey.nirdipsijapati.com.np/
 
-This project was built with [Lovable](https://lovable.dev).
+---
 
-**Live app**: https://geoplot.lovable.app
+## 🚀 Project Overview
 
-## Build with Lovable
+Surveying involves collecting field observations, performing mathematical calculations, adjusting measurements, and preparing drawings.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/cc07a80b-5ab8-43e2-a0cd-86b16a013bd3).
+GeoPlot aims to make these workflows easier through an integrated digital workspace.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+Users can enter or paste observations directly from Excel, perform surveying calculations, and inspect results with formulas, arithmetic checks, and warnings.
 
-## Development
+## ✨ Key Features
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+### 1. Survey Calculator
+Perform common surveying calculations, including:
 
+- Reduced Level (RL) Calculation
+- RL Correction
+- Coordinate Calculation
+- Coordinate Correction
+- Angle Adjustment
+- Bearing Calculation
+- Distance Calculation
+- Traverse Calculation
+
+### 2. Survey Visualizer
+
+Transform survey coordinates into visual representations.
+
+- Plot coordinates by layer.
+- Join points using lines and polygons.
+- Measure distances and other geometric properties.
+- Visualize elevation differences using colour.
+- Generate longitudinal and cross-sectional profiles.
+- Export drawings.
+
+### 3. Project Workspace
+
+- Create new survey projects.
+- Open existing projects.
+- Work with sample projects.
+- Manage survey data through a centralized workspace.
+
+### 4. Calculation Transparency
+
+GeoPlot focuses on making calculations understandable, not just generating numerical outputs.
+
+- Display calculation formulas.
+- Show arithmetic checks.
+- Identify potential warnings.
+- Make results easier to inspect and verify.
+
+## 🛠️ Technology & Architecture
+
+GeoPlot is a browser-based engineering application.
+
+The live application provides a survey workspace with calculator, visualizer, project management, and settings modules.
+
+*The complete implementation stack and framework details can be added here once documented from the source code.*
+
+## 🎯 Project Objectives
+
+- Digitize common surveying workflows.
+- Reduce repetitive manual calculations.
+- Improve accessibility of surveying tools.
+- Connect field observations with coordinate visualization.
+- Make engineering calculations more transparent.
+- Provide an accessible workspace for surveying students and practitioners.
+
+## 👷 Who Can Use GeoPlot?
+
+- Civil Engineering Students
+- Surveying Students
+- Civil Engineers
+- Surveying Professionals
+- Engineering Educators
+
+## 🌐 Try GeoPlot
+
+1. Visit https://survey.nirdipsijapati.com.np/
+2. Create a new project or open the sample project.
+3. Enter or paste your survey observations.
+4. Perform the required calculations.
+5. Visualize your survey coordinates.
+6. Inspect and export your results.
+
+**Note:** The current application indicates that project data is stored on the user's device.
+
+## 🔮 Future Development
+
+Potential areas for further development include:
+
+- More surveying calculation modules.
+- Improved drawing and visualization capabilities.
+- Additional export formats.
+- Enhanced project management.
+- More advanced surveying workflows.
+- Expanded testing and calculation validation.
+
+## 👨‍💻 Developer
+
+**Nirdip Sijapati**  
+Civil Engineering Student | IOE, Purwanchal Campus, Dharan, Nepal
+
+- 🌐 Portfolio: https://www.nirdipsijapati.com.np
+- 💼 LinkedIn: https://www.linkedin.com/in/nirdip-sijapati-043a15391/
+- 🐙 GitHub: https://github.com/sijapatisankalp-ship-it
+
+---
+
+⭐ If you find GeoPlot useful, consider sharing it with fellow engineering students and surveying professionals.
+
+*Built to make surveying calculations and visualization simpler.*
 ```sh
 git clone <this-repository-url>
 cd <repository-name>
